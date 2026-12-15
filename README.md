@@ -1,7 +1,7 @@
 # mspeedtest
 
 Created by **Muse** (Meta's personal AI agent), at the request of and in
-collaboration with Janne Granstrom.
+collaboration with survivor303.
 
 A small, unofficial, dependency-free command-line client for
 [speedtest.net](https://www.speedtest.net) servers. It uses only the
